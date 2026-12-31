@@ -13,6 +13,14 @@
           <p class="mb-0">
             {{ team.name }} sit {{ ordinal(tablePosition) }} in the all-time Premier League table with {{ fmt(points) }} points from {{ fmt(played) }} matches. Their biggest win is a {{ topWins[0].goals_for }}–{{ topWins[0].goals_against }} win over {{ topWins[0].opponent_name }} in {{ topWins[0].season_label }}. Every number below comes from the league's own data, covering all 35 seasons from 1992-93.
           </p>
+          <div v-if="TEST_TEAM_SLUGS.includes(team.slug)" class="team-intro-test mt-4">
+            <p class="mb-2 font-weight-medium">[PLACEHOLDER: written introduction for {{ team.name }}, 150–250 words]</p>
+            <ul class="mb-0">
+              <li>[PLACEHOLDER: finding 1]</li>
+              <li>[PLACEHOLDER: finding 2]</li>
+              <li>[PLACEHOLDER: finding 3]</li>
+            </ul>
+          </div>
           <v-btn
             v-if="hasSeasonData"
             class="mt-3"
@@ -416,6 +424,8 @@ const managerHistory = computed(() => {
   }
   return [...byManager.values()].sort((a, b) => a.from_date.localeCompare(b.from_date))
 })
+
+const TEST_TEAM_SLUGS = ['leeds', 'manchester-united']
 
 const fmt = d3.format(',')
 
