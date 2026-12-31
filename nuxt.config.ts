@@ -50,6 +50,10 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   ssr: true,
 
+  experimental: {
+    inlineSSRStyles: false
+  },
+
   modules: ['@nuxtjs/sitemap'],
 
   site: {
