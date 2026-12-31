@@ -13,12 +13,10 @@
           <p class="mb-0">
             {{ team.name }} sit {{ ordinal(tablePosition) }} in the all-time Premier League table with {{ fmt(points) }} points from {{ fmt(played) }} matches. Their biggest win is a {{ topWins[0].goals_for }}–{{ topWins[0].goals_against }} win over {{ topWins[0].opponent_name }} in {{ topWins[0].season_label }}. Every number below comes from the league's own data, covering all 35 seasons from 1992-93.
           </p>
-          <div v-if="TEST_TEAM_SLUGS.includes(team.slug)" class="team-intro-test mt-4">
-            <p class="mb-2 font-weight-medium">[PLACEHOLDER: written introduction for {{ team.name }}, 150–250 words]</p>
+          <div v-if="teamIntro" class="mt-4">
+            <p class="mb-2">{{ teamIntro.intro }}</p>
             <ul class="mb-0">
-              <li>[PLACEHOLDER: finding 1]</li>
-              <li>[PLACEHOLDER: finding 2]</li>
-              <li>[PLACEHOLDER: finding 3]</li>
+              <li v-for="finding in teamIntro.findings" :key="finding">{{ finding }}</li>
             </ul>
           </div>
           <v-btn
@@ -348,6 +346,7 @@ import { allTime } from '~/composables/useAllTimeData'
 import { seasonTable } from '~/composables/useSeasonData'
 import { managerTimeline } from '~/composables/useManagerData'
 import { teamColour } from '~/composables/teamColours'
+import { teamIntros } from '~/composables/teamIntros'
 import { managerSlug } from '~/utils/managerPages'
 import { seasonTeamBySlug } from '~/utils/seasonTeams'
 
@@ -425,7 +424,7 @@ const managerHistory = computed(() => {
   return [...byManager.values()].sort((a, b) => a.from_date.localeCompare(b.from_date))
 })
 
-const TEST_TEAM_SLUGS = ['leeds', 'manchester-united']
+const teamIntro = computed(() => teamIntros[team.slug] ?? null)
 
 const fmt = d3.format(',')
 
