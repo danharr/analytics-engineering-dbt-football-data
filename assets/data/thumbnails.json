@@ -8,43 +8,43 @@
       "rows": [
         {
           "label": "Manchester United",
-          "value": 2622,
-          "display": "2,622"
+          "value": 2631,
+          "display": "2,631"
         },
         {
           "label": "Arsenal",
-          "value": 2500,
-          "display": "2,500"
+          "value": 2514,
+          "display": "2,514"
         },
         {
           "label": "Liverpool",
-          "value": 2420,
-          "display": "2,420"
+          "value": 2435,
+          "display": "2,435"
         },
         {
           "label": "Chelsea",
-          "value": 2382,
-          "display": "2,382"
+          "value": 2395,
+          "display": "2,395"
         },
         {
           "label": "Tottenham Hotspur",
-          "value": 2004,
-          "display": "2,004"
+          "value": 2016,
+          "display": "2,016"
         },
         {
           "label": "Manchester City",
-          "value": 1979,
-          "display": "1,979"
+          "value": 1993,
+          "display": "1,993"
         },
         {
           "label": "Everton",
-          "value": 1771,
-          "display": "1,771"
+          "value": 1774,
+          "display": "1,774"
         },
         {
           "label": "Newcastle United",
-          "value": 1668,
-          "display": "1,668"
+          "value": 1682,
+          "display": "1,682"
         }
       ]
     }
@@ -58,33 +58,33 @@
       "rows": [
         {
           "label": "Manchester United",
-          "value": 776,
-          "display": "776"
+          "value": 779,
+          "display": "779"
         },
         {
           "label": "Arsenal",
-          "value": 728,
-          "display": "728"
+          "value": 731,
+          "display": "731"
         },
         {
           "label": "Liverpool",
-          "value": 699,
-          "display": "699"
+          "value": 703,
+          "display": "703"
         },
         {
           "label": "Chelsea",
-          "value": 686,
-          "display": "686"
+          "value": 690,
+          "display": "690"
         },
         {
           "label": "Manchester City",
-          "value": 580,
-          "display": "580"
+          "value": 583,
+          "display": "583"
         },
         {
           "label": "Tottenham Hotspur",
-          "value": 564,
-          "display": "564"
+          "value": 567,
+          "display": "567"
         },
         {
           "label": "Everton",
@@ -93,8 +93,8 @@
         },
         {
           "label": "Newcastle United",
-          "value": 456,
-          "display": "456"
+          "value": 460,
+          "display": "460"
         }
       ]
     }
@@ -279,7 +279,7 @@
         {
           "label": "2026-27",
           "a": 20,
-          "b": 10
+          "b": 18
         }
       ]
     }
@@ -327,7 +327,7 @@
             73534,
             73747,
             73975,
-            74146
+            74119
           ]
         },
         {
@@ -366,7 +366,7 @@
             61459,
             61127,
             61006,
-            60777
+            61022
           ]
         },
         {
@@ -409,45 +409,6 @@
           ]
         },
         {
-          "name": "Manchester City",
-          "points": [
-            24698,
-            26684,
-            21883,
-            27941,
-            null,
-            null,
-            null,
-            null,
-            34058,
-            null,
-            34565,
-            46830,
-            45259,
-            42856,
-            39988,
-            null,
-            43065,
-            45513,
-            45880,
-            47045,
-            46974,
-            47080,
-            45365,
-            54041,
-            54019,
-            54070,
-            54130,
-            54219,
-            52774,
-            53249,
-            53399,
-            52575,
-            52730,
-            60742
-          ]
-        },
-        {
           "name": "Liverpool",
           "points": [
             37009,
@@ -483,7 +444,7 @@
             55809,
             60330,
             60389,
-            60345
+            60367
           ]
         },
         {
@@ -522,7 +483,46 @@
             60236,
             60251,
             60217,
-            60229
+            60227
+          ]
+        },
+        {
+          "name": "Manchester City",
+          "points": [
+            24698,
+            26684,
+            21883,
+            27941,
+            null,
+            null,
+            null,
+            null,
+            34058,
+            null,
+            34565,
+            46830,
+            45259,
+            42856,
+            39988,
+            null,
+            43065,
+            45513,
+            45880,
+            47045,
+            46974,
+            47080,
+            45365,
+            54041,
+            54019,
+            54070,
+            54130,
+            54219,
+            52774,
+            53249,
+            53399,
+            52575,
+            52730,
+            59695
           ]
         }
       ],
@@ -1302,7 +1302,7 @@
           "display": "7"
         },
         {
-          "label": "Wolverhampton Wanderers",
+          "label": "Bournemouth",
           "value": 6,
           "display": "6"
         }
@@ -1317,18 +1317,6 @@
       "kind": "squares",
       "rows": [
         {
-          "label": "Aston Villa",
-          "cells": [
-            "L",
-            "W",
-            "D",
-            "W",
-            "W",
-            "D",
-            "D"
-          ]
-        },
-        {
           "label": "Arsenal",
           "cells": [
             "L",
@@ -1336,27 +1324,51 @@
             "W",
             "W",
             "W",
-            "W"
-          ]
-        },
-        {
-          "label": "Bournemouth",
-          "cells": [
-            "L",
             "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "label": "Fulham",
-          "cells": [
-            "L",
+            "D",
+            "D",
+            "D",
+            "D",
             "W",
             "W",
             "D",
+            "W"
+          ]
+        },
+        {
+          "label": "Manchester City",
+          "cells": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "D",
+            "D",
+            "W",
+            "W",
             "D"
+          ]
+        },
+        {
+          "label": "Brighton and Hove Albion",
+          "cells": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "W",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "label": "Liverpool",
+          "cells": [
+            "L",
+            "D",
+            "W",
+            "D",
+            "W"
           ]
         }
       ]
@@ -1570,14 +1582,14 @@
           "display": "8"
         },
         {
-          "label": "TOT vs LIV",
+          "label": "LIV vs MUN",
           "value": 8,
           "display": "8"
         },
         {
-          "label": "LIV vs MUN",
-          "value": 7,
-          "display": "7"
+          "label": "TOT vs LIV",
+          "value": 8,
+          "display": "8"
         },
         {
           "label": "STO vs TOT",
@@ -1670,14 +1682,14 @@
           "display": "34.4%"
         },
         {
+          "label": "Sunderland",
+          "value": 33.9,
+          "display": "33.9%"
+        },
+        {
           "label": "Derby County",
           "value": 33.8,
           "display": "33.8%"
-        },
-        {
-          "label": "Sunderland",
-          "value": 33.7,
-          "display": "33.7%"
         },
         {
           "label": "Stoke City",
