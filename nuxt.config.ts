@@ -1,7 +1,7 @@
 import { defineNuxtConfig } from 'nuxt/config'
 import vuetify from 'vite-plugin-vuetify'
 import type { Nitro } from 'nitropack'
-import { copyFileSync, mkdirSync, readdirSync, readFileSync } from 'node:fs'
+import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { teamSlugsFromCsv } from './utils/teamSlugs'
 import { MANAGER_SLUGS } from './utils/managerPages'
@@ -128,6 +128,7 @@ gtag('config', 'G-HRJ1G6XTG1', { 'send_page_view': false });`
       outputPublicDir = nitro.options.output.publicDir
     },
     'close'() {
+      rmSync(join(outputPublicDir, '200.html'), { force: true })
       const srcDir = join(process.cwd(), 'assets/data')
       const dstDir = join(outputPublicDir, 'data')
       mkdirSync(dstDir, { recursive: true })
